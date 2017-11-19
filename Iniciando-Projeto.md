@@ -61,6 +61,7 @@
 ## PropTypes
 
 `yarn add prop-types`
+
 `import PropTypes from 'prop-types';`
 
 ----------------
