@@ -27,9 +27,9 @@
 ##### Cole nas devDependencies em package.json
   `yarn install`
 #### Pacotes
-	yarn global add --dev babel-eslint eslint-config-airbnb eslint-plugin-react-native
+	yarn global add babel-eslint eslint-config-airbnb eslint-plugin-react-native --dev
         ou instale todos*:
-	yarn global add --dev eslint eslint-config-airbnb eslint-plugin-jsx-a11y eslint-plugin-react-native eslint-plugin-import babel-eslint eslint-plugin-react
+	yarn global add eslint eslint-config-airbnb eslint-plugin-jsx-a11y eslint-plugin-react-native eslint-plugin-import babel-eslint eslint-plugin-react --dev
 
 #### Crie .eslintrc
     {
