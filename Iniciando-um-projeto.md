@@ -1,7 +1,3 @@
-
-## **Verifique esta instalado o cli**
-`yarn global add react-native-cli`
-
 ## Iniciar um novo projeto
 `react-native init projeto`
 
