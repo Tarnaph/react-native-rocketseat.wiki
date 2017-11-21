@@ -82,11 +82,13 @@
 	}
 
 #### Adicione em .eslintrc
-   "setting": {
+
+    "setting": {
         "import/resolver": {
             "babel-module": {}
         }
     }
+
 #### Se de erro limpar cache[verificar qual é o certo]
 `react-native start -- --reset-cache`
 
