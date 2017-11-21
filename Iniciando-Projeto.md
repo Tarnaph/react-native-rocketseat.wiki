@@ -83,7 +83,9 @@
 
 #### Se de erro limpar cache[verificar qual é o certo]
 `react-native start -- --reset-cache`
+
 `npm start -- --reset-cache`
+
 `yarn cache clean`
 
 ----------------
