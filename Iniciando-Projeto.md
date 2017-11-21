@@ -4,7 +4,7 @@
 ## Instalando Reactotron
 `yarn add reactotron-react-native --dev`
 
-#### Crie uma pasta chamada config com ReactotronConfig.js
+#### Crie uma pasta chamada src/config com ReactotronConfig.js
 
     import Reactotron from 'reactotron-react-native';
     const tron = Reactotron
