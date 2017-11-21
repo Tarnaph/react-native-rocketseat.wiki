@@ -88,7 +88,7 @@
 
 `yarn cache clean`
 
-#### Resolver o config para o eslinga não achar que é um modulo
+#### Resolver o config para o eslint não achar que é um modulo
 `yarn add eslint-import-resolver-babel-module`
 
 ----------------
