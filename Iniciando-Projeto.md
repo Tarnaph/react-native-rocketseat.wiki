@@ -64,4 +64,26 @@
 
 `import PropTypes from 'prop-types';`
 
+## Module Resolver
+`yarn add babel-plugin-module-resolver --dev`
+
+#### Em .babelrc
+	{
+	  "presets": ["react-native"],
+	  "plugins": [
+	  	[
+	  		"module-resolver",
+	  		{
+	  			"root": ["./src"],
+	  			"extensions": [".js", ".ios.js", ".android.js"]
+	  		}
+	  	]
+	  ]
+	}
+
+#### Se de erro limpar cache[verificar qual é o certo]
+`react-native start -- --reset-cache`
+`npm start -- --reset-cache`
+`yarn cache clean`
+
 ----------------
