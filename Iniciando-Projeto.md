@@ -36,36 +36,36 @@
 
 #### Crie .eslintrc
 
-    {
-        "parser": "babel-eslint",
-        "env": {
-            "browser": true,
-            "jest": true
-        },
-        "plugins": [
-            "react-native",
-            "jsx-a11y",
-            "import"
-        ],
-        "extends": [
-            "airbnb",
-            "plugin:react-native/all"
-        ],
-        "rules": {
-            "react/jsx-filename-extension": ["error", {"extensions": [".js", ".jsx"] }],
-            "global-require": "off",
-            "no-console": "off",
-            "import/prefer-default-export": "off"
-        },
-        "globals": {
-            "__DEV__": true
-        },
-        "setting": {
-            "import/resolver": {
-                "babel-module": {}
-            }
-        }
+{
+    "parser": "babel-eslint",
+    "env": {
+      "browser": true,
+      "jest": true
+    },
+    "plugins": [
+      "react-native",
+      "jsx-a11y",
+      "import"
+    ],
+    "extends": [
+      "airbnb",
+      "plugin:react-native/all"
+    ],
+    "rules": {
+      "react/jsx-filename-extension": ["error", { "extensions": [".js", ".jsx"] }],
+      "global-require": "off",
+      "no-console": "off",
+      "import/prefer-default-export": "off"
+    },
+    "settings": {
+      "import/resolver": {
+        "babel-module": {}
+      }
+    },
+    "globals": {
+      "__DEV__": true
     }
+  }
 
 ## PropTypes
 
