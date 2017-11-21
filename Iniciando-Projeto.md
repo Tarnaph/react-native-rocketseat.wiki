@@ -6,12 +6,15 @@
 
 #### Crie uma pasta chamada src/config com ReactotronConfig.js
 
-    import Reactotron from 'reactotron-react-native';
-    const tron = Reactotron
-      .configure()
-      .useReactNative()
-      .connect();
-    console.tron = tron;
+	import Reactotron from 'reactotron-react-native';
+
+	if (__DEV__) {
+		const tron = Reactotron
+		  .configure()
+		  .useReactNative()
+		  .connect();
+		console.tron = tron;
+	}
 
 #### No arquivo app.js
 `import './config/ReactotronConfig';`
@@ -32,6 +35,7 @@
 	yarn add eslint eslint-config-airbnb eslint-plugin-jsx-a11y eslint-plugin-react-native eslint-plugin-import babel-eslint eslint-plugin-react --dev
 
 #### Crie .eslintrc
+
     {
         "parser": "babel-eslint",
         "env": {
@@ -55,6 +59,11 @@
         },
         "globals": {
             "__DEV__": true
+        },
+        "setting": {
+            "import/resolver": {
+                "babel-module": {}
+            }
         }
     }
 
