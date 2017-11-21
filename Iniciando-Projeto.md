@@ -36,7 +36,7 @@
 
 #### Crie .eslintrc
 
-{
+  {
     "parser": "babel-eslint",
     "env": {
       "browser": true,
