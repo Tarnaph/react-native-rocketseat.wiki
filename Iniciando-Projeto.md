@@ -108,4 +108,13 @@
 #### Resolver o config para o eslint não achar que é um modulo
 `yarn add eslint-import-resolver-babel-module`
 
+## Icons
+`yarn add react-native-vector-icons`
+
+####
+E para link a nova biblioteca
+
+`react-native link react-native-vector-icons`
+
+
 ----------------
