@@ -118,4 +118,5 @@ E para link a nova biblioteca
 
 #### Import 
 import Icon from 'react-native-vector-icons/FontAlvo';
+
 ----------------
