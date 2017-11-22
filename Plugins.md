@@ -1,7 +1,7 @@
 ------------------------------
 ##  React Navigation
 
-#### [React Navigation Site](https://reactnavigation.org)
+#### [React Navigation - Site](https://reactnavigation.org)
 
 Routers define the relationship between URIs, actions, and navigation state. Share navigation logic between mobile apps, web apps, and server rendering.
 
@@ -9,7 +9,7 @@ Routers define the relationship between URIs, actions, and navigation state. Sha
 `yarn add react-navigation`
 
 ## ApiSauce
-#### [ApiSauce](https://github.com/infinitered/apisauce)
+#### [ApiSauce - Site](https://github.com/infinitered/apisauce)
 Talking to APIs doesn't have to be awkward anymore.
 ####
 `yarn add apisauce`
