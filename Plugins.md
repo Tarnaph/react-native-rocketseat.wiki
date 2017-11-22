@@ -8,4 +8,10 @@ Routers define the relationship between URIs, actions, and navigation state. Sha
 #### Install
 `yarn add react-navigation`
 
+## ApiSauce
+#### [ApiSauce](https://github.com/infinitered/apisauce)
+Talking to APIs doesn't have to be awkward anymore.
+####
+`yarn add apisauce`
+
 ------------------------------
