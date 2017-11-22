@@ -15,6 +15,7 @@ Talking to APIs doesn't have to be awkward anymore.
 `yarn add apisauce`
 
 Crie uma pasta /src/services/api.js e configure api.
+
 `import api from './services/api';`
 
 ------------------------------
