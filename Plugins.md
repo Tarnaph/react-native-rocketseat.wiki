@@ -13,5 +13,6 @@ Routers define the relationship between URIs, actions, and navigation state. Sha
 Talking to APIs doesn't have to be awkward anymore.
 ####
 `yarn add apisauce`
+Crie uma pasta /src/services/api.js e configure api
 
 ------------------------------
