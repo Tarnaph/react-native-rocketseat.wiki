@@ -114,10 +114,9 @@
 
 ####
 E para link a nova biblioteca
-
 `react-native link react-native-vector-icons`
 
 #### Import 
-import Icon from 'react-native-vector-icons/FontAlvo';
+`import Icon from 'react-native-vector-icons/FontAlvo';`
 
 ----------------
