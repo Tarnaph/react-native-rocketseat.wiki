@@ -107,6 +107,9 @@
 
 #### Resolver o config para o eslint não achar que é um modulo
 `yarn add eslint-import-resolver-babel-module`
+ou 
+
+`yarn add eslint-plugin-import eslint-import-resolver-babel-module`
 
 ## Icons
 
