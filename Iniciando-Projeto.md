@@ -109,6 +109,7 @@
 `yarn add eslint-import-resolver-babel-module`
 
 ## Icons
+
 `yarn add react-native-vector-icons`
 
 ####
