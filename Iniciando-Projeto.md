@@ -99,11 +99,9 @@
     }
 
 #### Se de erro limpar cache[verificar qual é o certo]
+
 `react-native start -- --reset-cache`
 
-`npm start -- --reset-cache`
-
-`yarn cache clean`
 
 #### Resolver o config para o eslint não achar que é um modulo
 `yarn add eslint-import-resolver-babel-module`
@@ -117,6 +115,7 @@ ou
 
 ####
 E para link a nova biblioteca
+
 `react-native link react-native-vector-icons`
 
 #### Import 
