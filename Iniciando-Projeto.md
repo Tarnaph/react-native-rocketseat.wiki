@@ -3,21 +3,25 @@
 
 ## Instalando Reactotron
 `yarn add reactotron-react-native --dev`
+`yarn add reactotron-redux`
 
 #### Crie uma pasta chamada src/config com ReactotronConfig.js
 
-	import {NativeModules} from 'react-native';
-	import Reactotron from 'reactotron-react-native';
+  import { NativeModules } from 'react-native';
+  import Reactotron from 'reactotron-react-native';
+  import { reactotronRedux } from 'reactotron-redux';
 
-	if (__DEV__) {
-	  const scriptURL = NativeModules.SourceCode.scriptURL;
-	  scriptHostname = scriptURL.split('://')[1].split(':')[0];
-	  const tron = Reactotron
-	    .configure({host: scriptHostname})
-	    .useReactNative()
-	    .connect();
-	  console.tron = tron;
-	}
+  if (__DEV__) {
+    const scriptURL = NativeModules.SourceCode.scriptURL;
+    scriptHostname = scriptURL.split('://')[1].split(':')[0];
+    const tron = Reactotron
+      .configure({ host: scriptHostname })
+      .useReactNative()
+      .use(reactotronRedux())
+      .connect();
+    tron.clear();
+    console.tron = tron;
+  }
 
 #### No arquivo app.js
 `import './config/ReactotronConfig';`
